@@ -2,7 +2,7 @@
 
 依据飞书文档《C版本-音乐播放器实现步骤》实现的简易菜单驱动音乐播放器。
 
-> 远端仓库：https://atomgit.com/xiao921924/music-player （仓库显示名：音乐播放器）
+> 远端仓库：https://github.com/offcuttss/music-player
 
 ## 使用的数据结构
 
